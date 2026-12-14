@@ -1,0 +1,12 @@
+Filas: 600 Duplicados de variables: 0
+k=2: silueta=0.2216, inercia=2358.10
+k=3: silueta=0.1944, inercia=2079.56
+k=4: silueta=0.1855, inercia=1872.24
+k=5: silueta=0.1866, inercia=1702.37
+k=6: silueta=0.1898, inercia=1552.56
+k elegido: 2 ARI semilla alternativa: 1.0
+grupo  n    hora  laboral pasajeros buses retraso
+0      317  13.48 1.0     52.11     5.55  7.71
+1      283  13.52 0.0     37.91     5.52  7.14
+Caso nuevo: [0]
+Varianza PCA: 0.4714620561171585
